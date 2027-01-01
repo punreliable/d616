@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import logoMarvel from './assets/logoMarvel.svg'
 import logoPun from './assets/logoPunreliable.svg'
@@ -15,19 +15,18 @@ const Punreliable = {
 
 
 function App() {
-  // const [count, setCount] = useState(0)
-  const [firstDie, rollFirstDie] = useState(0)
-
-  useEffect(
-    () => {
-      rollFirstDie(dice.roll())
-      console.log(dice.roll())
-    },
-    [firstDie]
-  )
+  const [firstDie, rollFirstDie] = useState(dice.roll())
 
   return (
     <>
+      <header className="app-header">
+        <h1>Punreliable Dice</h1>
+        <p>Roll result</p>
+        <output className="dice-result" aria-live="polite">{firstDie}</output>
+        <button type="button" onClick={() => rollFirstDie(dice.roll())}>
+          Roll the die
+        </button>
+      </header>
       <div className="card">
         <a href="https://react.dev" target="_blank">
           <img src={logoPun} className="logo react" alt={ Punreliable.name + ' logo'} />

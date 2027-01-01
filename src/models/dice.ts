@@ -1,7 +1,8 @@
+const faces = [2, 3, 4, 5, 6, 'M'] as const
+
 const dice = {
-  sides: 6,
   roll() {
-    return Math.floor(Math.random() * this.sides) + 1
+    return faces[Math.floor(Math.random() * faces.length)]
   }
 }
 
