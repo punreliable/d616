@@ -46,12 +46,6 @@ function App() {
         </a>
       </div>
       <div className="card">
-        <h1>Vite + React</h1>
-        <h1>{Punreliable.name + ' + Vite'}</h1>
-        <h1>{'Marvel + ' + Punreliable.name}</h1>
-        <h1>Dice + Marvel</h1>
-      </div>
-      <div className="card">
         {/* <button onClick={() => rollFirstDie((firstDie) => {
           Math.floor(Math.random() * dice.sides) + 1
           })}>
